@@ -1,5 +1,5 @@
 # ModernPay Core — Maîtriser Java Moderne (17 → 21 → 25)
-
+[![ModernPay Core CI](https://github.com)](https://github.com)
 Formation pratique open-source en **Java pur (zéro framework)** conçue pour accompagner les développeurs professionnels et les étudiants avancés dans la modernisation de leur code Java.
 
 ---
